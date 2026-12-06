@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+/* ============ TOKENS: sidens farver og skrift ============ */
+@theme {
+  /* Baggrunde */
+  --color-paper: #f6f2ec;        /* lys papirfarve, hovedbaggrund */
+  --color-sand: #ebe4de;         /* lidt mørkere, fx kompetencer */
+  --color-aubergine: #28232e;    /* mørk baggrund, case og kontakt */
+
+  /* Tekst */
+  --color-ink: #262229;          /* overskrifter og vigtig tekst */
+  --color-ink-soft: #60595b;     /* brødtekst */
+  --color-muted: #6b6467;        /* små labels på lys baggrund */
+  --color-muted-dark: #b8aeb7;   /* små labels på mørk baggrund */
+
+  /* Detaljer */
+  --color-line: #d7d0ca;         /* tynde streger */
+  --color-brick: #ac7461;        /* murstensfarve, kun til pynt */
+  --color-brick-dark: #8e555e;   /* murstensfarve til tekst */
+
+  /* Farveforløb, lyse: til mørke baggrunde */
+  --color-pink: #f079a8;
+  --color-violet: #a67ed5;
+  --color-blue: #75b1e6;
+
+  /* Farveforløb, dybe: til lys baggrund */
+  --color-pink-deep: #d4478a;
+  --color-violet-deep: #8a5cc4;
+  --color-blue-deep: #3f86c9;
+
+  /* Skrift */
+  --font-sans: "Helvetica Neue", "Segoe UI", Arial, sans-serif;
+}
+
+/* ============ EGNE KLASSER: det, Tailwind ikke har ============ */
+
+/* Tekst med farveforløb på lys baggrund */
+@utility gradient-text {
+  background-image: linear-gradient(100deg, var(--color-pink-deep), var(--color-violet-deep) 52%, var(--color-blue-deep));
+  background-clip: text;
+  color: transparent;
+}
+
+/* Tekst med farveforløb på mørk baggrund */
+@utility gradient-text-light {
+  background-image: linear-gradient(100deg, var(--color-pink), var(--color-violet) 52%, var(--color-blue));
+  background-clip: text;
+  color: transparent;
+}
+
+/* Streger og flader med farveforløb */
+@utility bg-gradient-brand {
+  background-image: linear-gradient(100deg, var(--color-pink), var(--color-violet) 52%, var(--color-blue));
+}
+
+/* ============ GRUNDLAG: gælder hele siden ============ */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-paper text-ink font-sans antialiased;
+  }
+  ::selection {
+    background: #e8a4c7;
+    color: var(--color-ink);
+  }
+}
