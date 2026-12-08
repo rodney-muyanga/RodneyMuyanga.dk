@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* ============ TOKENS: sidens farver og skrift ============ */
+/* ============ TOKENS: sidens farver, mål og skrift ============ */
 @theme {
   /* Baggrunde */
   --color-paper: #f6f2ec;        /* lys papirfarve, hovedbaggrund */
@@ -16,7 +16,8 @@
   /* Detaljer */
   --color-line: #d7d0ca;         /* tynde streger */
   --color-brick: #ac7461;        /* murstensfarve, kun til pynt */
-  --color-brick-dark: #8e555e;   /* murstensfarve til tekst */
+  --color-brick-dark: #8e555e;   /* murstensfarve til tekst på lys baggrund */
+  --color-brick-light: #b98276;  /* murstensfarve til tekst på mørk baggrund */
 
   /* Farveforløb, lyse: til mørke baggrunde */
   --color-pink: #f079a8;
@@ -27,6 +28,10 @@
   --color-pink-deep: #d4478a;
   --color-violet-deep: #8a5cc4;
   --color-blue-deep: #3f86c9;
+
+  /* Layout */
+  --container-content: 1360px;               /* maks. bredde for indhold */
+  --spacing-edge: clamp(20px, 5.2vw, 90px);  /* luft i siderne */
 
   /* Skrift */
   --font-sans: "Helvetica Neue", "Segoe UI", Arial, sans-serif;
