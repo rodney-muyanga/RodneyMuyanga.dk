@@ -1,10 +1,12 @@
 import Container from './page/building-blocks/Container'
+import SectionLabel from './page/building-blocks/SectionLabel'
 
 function App() {
   return (
     <main className="py-10">
       <Container>
-        <h1 className="text-7xl font-extralight uppercase tracking-tight">
+        <SectionLabel number="01" label="Om mig" />
+        <h1 className="mt-6 text-7xl font-extralight uppercase tracking-tight">
           Rodney <span className="gradient-text">Muyanga</span>
         </h1>
         <p className="mt-6 text-ink-soft">IT-konsulent · Datamatiker</p>
@@ -13,7 +15,8 @@ function App() {
 
       <section className="mt-10 bg-aubergine py-10">
         <Container>
-          <p className="text-4xl font-light text-paper">
+          <SectionLabel number="02" label="Udvalgt case" tone="dark" />
+          <p className="mt-6 text-4xl font-light text-paper">
             Et projekt, der skulle <span className="gradient-text-light">helt i mål.</span>
           </p>
         </Container>
