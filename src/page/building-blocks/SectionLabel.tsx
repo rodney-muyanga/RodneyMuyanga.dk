@@ -5,8 +5,8 @@ type SectionLabelProps = {
 }
 
 const tones = {
-  light: { text: 'text-muted', number: 'text-warm', line: 'bg-line' },
-  dark: { text: 'text-paper/70', number: 'text-warm-light', line: 'bg-paper/20' },
+  light: { text: 'text-muted', number: 'text-brick-dark', line: 'bg-line' },
+  dark: { text: 'text-muted-dark', number: 'text-brick-light', line: 'bg-paper/20' },
 }
 
 function SectionLabel({ number, label, tone = 'light' }: SectionLabelProps) {
