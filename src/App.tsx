@@ -1,27 +1,21 @@
-import Container from './page/building-blocks/Container'
-import SectionLabel from './page/building-blocks/SectionLabel'
+import { site } from './content/texts'
+import Header from './page/sections/header/Header'
 
 function App() {
   return (
-    <main className="py-10">
-      <Container>
-        <SectionLabel number="01" label="Om mig" />
-        <h1 className="mt-6 text-7xl font-extralight uppercase tracking-tight">
-          Rodney <span className="gradient-text">Muyanga</span>
-        </h1>
-        <p className="mt-6 text-ink-soft">IT-konsulent · Datamatiker</p>
-        <div className="mt-8 h-0.5 w-24 bg-gradient-brand"></div>
-      </Container>
-
-      <section className="mt-10 bg-aubergine py-10">
-        <Container>
-          <SectionLabel number="02" label="Udvalgt case" tone="dark" />
-          <p className="mt-6 text-4xl font-light text-paper">
-            Et projekt, der skulle <span className="gradient-text-light">helt i mål.</span>
-          </p>
-        </Container>
-      </section>
-    </main>
+    <>
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-60 focus:bg-white focus:px-5 focus:py-3"
+      >
+        {site.skipLink}
+      </a>
+      <Header />
+      <main id="main">
+        {/* Midlertidig: giver plads til at scrolle og teste headeren. Fjernes i feature/hero. */}
+        <div className="h-[200vh]" />
+      </main>
+    </>
   )
 }
 
